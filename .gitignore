@@ -1,0 +1,11 @@
+# secrets
+.env
+secrets.json
+
+# python
+__pycache__/
+*.pyc
+
+# runtime state, logs, cached market data
+data/
+evidence/
